@@ -1,0 +1,18 @@
+{
+  "restaurantes": [
+    {
+      "id": 1,
+      "nome": "Bella Tavola Italiana",
+      "imagem": "/images/caramujo.png",
+      "descricao": "Culinária italiana tradicional.",
+      "avaliacao": "4.5"
+    },
+    {
+      "id": 2,
+      "nome": "Prato Caramujo",
+      "imagem": "/images/caramujo.png",
+      "descricao": "Prato exótico com caramujo do mar.",
+      "avaliacao": "4.0"
+    }
+  ]
+}
